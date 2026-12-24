@@ -1,4 +1,4 @@
-# CS321 Project: Team 1
+# CS321 Project: Asteroid Defense
 
 This is our game Asteroid Defense for the project in CS 321. The game is a 
 simple 2D shooter where the player controls a spaceship and must defend against 
